@@ -1,0 +1,12 @@
+{
+    "id":  "nordtv24-radio-de",
+    "name":  "NordTV24 Radio",
+    "genre":  [
+                  "News",
+                  "Rock"
+              ],
+    "active":  true,
+    "continent":  "Europe",
+    "stream_url":  "https://radio.nordtv24.eu/listen/nordtv24_radio/radio.mp3",
+    "country":  "Germany"
+}
