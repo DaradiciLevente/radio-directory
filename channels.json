@@ -40372,15 +40372,15 @@
     "active": true
   }
   {
-  "id": "nordtv24-radio-de",
-  "name": "NordTV24 Radio",
-  "country": "Germany",
-  "continent": "Europe",
-  "genre": [
-    "Rock",
-    "News"
-  ],
-  "stream_url": "https://radio.nordtv24.eu/listen/nordtv24_radio/radio.mp3",
-  "active": true
+    "id": "nordtv24-radio-de",
+    "name": "NordTV24 Radio",
+    "country": "Germany",
+    "continent": "Europe",
+    "genre": [
+      "Rock",
+      "News"
+    ],
+    "stream_url": "https://radio.nordtv24.eu/listen/nordtv24_radio/radio.mp3",
+    "active": true
   }
 ]
